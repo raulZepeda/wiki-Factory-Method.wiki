@@ -30,3 +30,7 @@ public static void main(String args[]){
     Product producto = aCreator.factoryMethod();
     producto.operacion();
 }
+
+
+
+![](http://www.codeproject.com/KB/architecture/570183/factory.png)
