@@ -35,5 +35,4 @@ Ejemplos graficos:
 
 ![](http://www.codeproject.com/KB/architecture/570183/factory.png)
 
-
 http://ntt.cc/wp-content/uploads/2008/10/clip-image004-thumb1.gif
